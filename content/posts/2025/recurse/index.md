@@ -33,7 +33,7 @@ I ended up looking at a ton of new things briefly that I also couldn't explore m
 
 ## "Never Graduate"
 
-The [Community](community.recurse.com) forum is a hidden gem: I actually found my sublease in NY on it, and community members sell their stuff for cheap (I was tempted by an NSO N64 Wireless Controller). The RC Zulip is still useful after graduating even though I don't check it frequently; you can discover many interesting NYC events on there and there's an active alumni channel.[^unrelated]
+The [Community](https://community.recurse.com) forum is a hidden gem: I actually found my sublease in NY on it, and community members sell their stuff for cheap (I was tempted by an NSO N64 Wireless Controller). The RC Zulip is still useful after graduating even though I don't check it frequently; you can discover many interesting NYC events on there and there's an active alumni channel.[^unrelated]
 
 RC was a ton of fun, and it felt very bittersweet to finish my batch, but I hope to take a bit of a break before I reapply so I can grow more as an engineer. I can see my limitations quite clearly (I can get sidetracked by new ideas, sometimes I can get in a rut and have a hard time coming up with a novel approach to a foreign problem, and I still struggle to commit to larger tasks), which I hope to work on. I'll apply again around 2030 and hopefully in a full-batch :)
 

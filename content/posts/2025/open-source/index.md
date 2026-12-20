@@ -414,7 +414,7 @@ As these notes are on YouTube videos or articles, they are going to be a bit mor
 - He doesn't relate to other's feelings which is something he feels bad about but points to the fact that open source lets you pick who you want to work with, though he does acknowlege that you need warm people to welcome you into the project and also have a good user interface, but he's more concerned on the engineering side.
 - Linus doesn't see himself as a visionary but a strong engineer: again, it's perspiration (Edison) rather than being a visionary (Tesla).
 
-### [Aalto Talk](httpdds://youtu.be/MShbP3OpASA) (2012)
+### [Aalto Talk](https://youtu.be/MShbP3OpASA) (2012)
 
 - Commercial: Linus likes easy availability of Linux from commercial interests even after he was initially nervous (but they help with QA/UI work). He enjoys staying on the engineering side even he doesn't do much programming anymore, but mostly communication.
 - For the desktop: most consumers don’t want to install an OS so you need preinstalls  
