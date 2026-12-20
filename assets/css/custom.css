@@ -261,3 +261,33 @@ body > header {
 .dark .newsletter-status {
     color: rgb(var(--color-neutral-400));
 }
+
+body > header,
+#main-content,
+body footer {
+    width: 100%;
+    max-width: 41rem;
+    margin-inline: auto;
+}
+#main-content .max-w-prose {
+    max-width: 100%;
+}
+
+.year-heading {
+    display: flex;
+    align-items: baseline;
+    gap: 0.4em;
+}
+.year-icon {
+    width: 0.73em;
+    height: 0.73em;
+    width: 1cap;
+    height: 1cap;
+    margin: 0;
+    flex-shrink: 0;
+    image-rendering: pixelated;
+}
+
+.dark .year-icon {
+    filter: invert(1);
+}

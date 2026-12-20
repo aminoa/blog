@@ -19,6 +19,10 @@ enableImageWebp = false
 # robots = ""
 fingerprintAlgorithm = "sha256"
 
+# Alt text for the pixel icons beside each year heading
+[yearIcons]
+  2026 = "Massive (synth)"
+
 [header]
   layout = "basic" # valid options: basic, hamburger, hybrid, custom
   # logo = "img/logo.jpg"
