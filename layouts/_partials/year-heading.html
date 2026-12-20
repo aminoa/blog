@@ -1,0 +1,16 @@
+{{/* Year heading with an optional pixel-art icon from assets/img/years/<year>.png.
+     Alt text comes from [yearIcons] in config/_default/params.toml */}}
+<h2 class="year-heading mt-12 text-2xl font-bold text-neutral-700 first:mt-8 dark:text-neutral-300">
+  {{ $alt := index (site.Params.yearIcons | default dict) . | default "" }}
+  {{ with resources.Get (printf "img/years/%s.png" .) }}
+    <img
+      class="year-icon"
+      src="{{ .RelPermalink }}"
+      width="32"
+      height="32"
+      alt="{{ $alt }}"
+      {{ if $alt }}title="{{ $alt }}"{{ else }}aria-hidden="true"{{ end }}
+    />
+  {{ end }}
+  {{ . }}
+</h2>
